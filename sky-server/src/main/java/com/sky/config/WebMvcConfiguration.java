@@ -74,6 +74,8 @@ public class WebMvcConfiguration extends WebMvcConfigurationSupport {
     protected void addResourceHandlers(ResourceHandlerRegistry registry) {
         registry.addResourceHandler("/doc.html").addResourceLocations("classpath:/META-INF/resources/");
         registry.addResourceHandler("/webjars/**").addResourceLocations("classpath:/META-INF/resources/webjars/");
+        registry.addResourceHandler("/static/**")
+                .addResourceLocations("file:D:/BaiduNetdiskDownload/苍穹外卖/资料/day01/后端初始工程/sky-take-out/sky-server/src/main/resources/upload/");
     }
 
 
