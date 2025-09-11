@@ -58,4 +58,11 @@ public interface DishMapper {
 
     @AtuoFill(value = OperationType.UPDATE)
     void update(Dish dish);
+
+    List<Dish> list(Dish dish);
+
+
+
+    @Select("select * from setmeal_dish where setmeal_id = #{setmealid}")
+    List<Dish> getBySetmealId(Long id);
 }
