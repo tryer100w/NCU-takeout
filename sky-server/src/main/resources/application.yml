@@ -56,9 +56,6 @@ sky:
     secret: ${sky.wechat.secret}
   
   ai:
-    # 阿里云 DashScope API Key
-    api-key: ${sky.ai.api-key}
-    # Qwen-2.5-plus 模型
     model: qwen-plus
     # 向量维度
     embedding-dimensions: 512

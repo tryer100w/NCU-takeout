@@ -19,3 +19,5 @@ sky:
   wechat:
     app-id: wxa2bb66ed90e2a2b8
     secret: d092499d25ec6867aba4e446ae9a7880
+  ai:
+    api-key: LXjgeSjI7WUIvoKqrUl9Eh8ymUXazZ
