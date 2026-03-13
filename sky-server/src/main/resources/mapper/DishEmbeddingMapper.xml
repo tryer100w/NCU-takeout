@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.sky.mapper.DishEmbeddingMapper">
+
+    <!-- 批量插入 -->
+    <insert id="batchInsert" parameterType="java.util.List">
+        INSERT INTO dish_embedding (dish_id, dish_name, description_text, embedding_vector, category_id, price, status, create_time, update_time)
+        VALUES
+        <foreach collection="list" item="item" separator=",">
+            (#{item.dishId}, #{item.dishName}, #{item.descriptionText}, #{item.embeddingVector}, #{item.categoryId}, #{item.price}, #{item.status}, #{item.createTime}, #{item.updateTime})
+        </foreach>
+    </insert>
+
+    <!-- 更新 -->
+    <update id="update" parameterType="com.sky.entity.DishEmbedding">
+        UPDATE dish_embedding
+        SET dish_name = #{dishName},
+            description_text = #{descriptionText},
+            embedding_vector = #{embeddingVector},
+            category_id = #{categoryId},
+            price = #{price},
+            status = #{status},
+            update_time = #{updateTime}
+        WHERE dish_id = #{dishId}
+    </update>
+
+</mapper>
